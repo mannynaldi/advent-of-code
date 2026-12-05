@@ -1,4 +1,8 @@
-.yarn
+# Node
 node_modules
-input.txt
-*.js
+
+# Rust
+target/
+
+# Puzzle inputs
+*/inputs

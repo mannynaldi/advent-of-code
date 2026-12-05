@@ -1,54 +1,12 @@
-# 🎄 Advent of Code 2025 🎄
+# 🎄 Advent of Code 🎄
 
-Welcome to my solutions repository for **[Advent of Code 2025](https://adventofcode.com/2025)**!
+Multi-year, multi-language repository for my **[Advent of Code](https://adventofcode.com/)** solutions.
 
-This space is dedicated to documenting my journey through the daily programming challenges. The goal is to solve the puzzles, possibly learn new concepts, and have fun!
+Each year lives in an isolated directory with its own toolchain, dependencies, and configuration.
 
----
+## 📁 Years
 
-## 🛠️ Language and Tools
-
-The solutions in this repository are written in **TypeScript**.
-
-Any specific libraries or tools used will be mentioned in the individual day folders if necessary.
-
----
-
-## 📁 Repository Structure
-
-The repository is organized by day. Each puzzle has a dedicated folder:
-
-```
-├── Day01/
-    ├── day01.js       # Code for Part 1 and Part 2
-    └── README.md        # (Optional) Notes or thoughts on the puzzle
-
-├── Day02/
-    ├── day02.js
-    └── ...
-
-├── ...
-
-└── Day12/
-```
-
----
-
-## 📊 Progress
-
-I will track the completed puzzles below.
-
-(⭐️ = Part 1 complete | 🌟 = Part 2 complete)
-
-* [x] **Day 01:** (⭐️) (🌟)
-* [x] **Day 02:** (⭐️) (🌟)
-* [x] **Day 03:** (⭐️) (🌟)
-* [x] **Day 04:** (⭐️) (🌟)
-* [x] **Day 05:** (⭐️) (🌟)
-* [x] **Day 06:** (⭐️) (🌟)
-* [x] **Day 07:** (⭐️) (🌟)
-* [x] **Day 08:** (⭐️) (🌟)
-* [x] **Day 09:** (⭐️) (🌟)
-* [ ] **Day 10:** (⭐️) ()
-* [ ] **Day 11:** () ()
-* [ ] **Day 12:** () ()
+| Year | Language | Directory | Status |
+| :--- | :--- | :--- | :--- |
+| **[2025](https://adventofcode.com/2025)** | TypeScript | [`2025/`](./2025/README.md) | 19 ⭐ |
+| **[2026](https://adventofcode.com/2026)** | Rust | [`2026/`](./2026/README.md) | In progress... |

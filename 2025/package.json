@@ -1,6 +1,5 @@
 {
-  "author": "hoopBit",
-  "packageManager": "yarn@4.11.0",
+  "author": "manuelnaldi",
   "dependencies": {
     "typescript": "^5.9.3"
   },
