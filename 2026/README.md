@@ -25,4 +25,4 @@ I will track the completed puzzles below.
 
 (⭐️ = Part 1 complete | 🌟 = Part 2 complete)
 
-* [x] **Day 01:** () ()
+* [x] **Day 01:** (⭐️) ()
