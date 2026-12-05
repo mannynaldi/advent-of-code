@@ -6,3 +6,6 @@ target/
 
 # Puzzle inputs
 */inputs
+
+# vscode
+.vscode
