@@ -9,3 +9,6 @@ target/
 
 # vscode
 .vscode
+
+# macOS
+.DS_store
